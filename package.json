@@ -54,7 +54,7 @@
 		"strip-ansi": "^7.1.0",
 		"use-debounce": "^10.1.0",
 		"wouter": "^3.9.0",
-		"ws": "^8.18.3"
+		"ws": "^8.23.1"
 	},
 	"devDependencies": {
 		"@babel/core": "^7.29.6",
